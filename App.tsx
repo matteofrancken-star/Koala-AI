@@ -16,7 +16,7 @@ import TermsOfService from './pages/TermsOfService';
 import PrivacyPolicy from './pages/PrivacyPolicy';
 import Eula from './pages/Eula';
 import AiTransparency from './pages/AiTransparency';
-import { KoalaIcon } from './constants';
+import { KoalaLogo } from './components/KoalaLogo';
 import { backendService } from './services/backend';
 import { supabase } from './services/supabase';
 
@@ -200,7 +200,7 @@ const Layout: React.FC<{ user: User; onLogout: () => void }> = ({ user, onLogout
     <div className="min-h-screen bg-[#F8F9FA] flex flex-col md:flex-row overflow-x-hidden">
       <aside className="hidden lg:flex w-80 bg-white border-r border-gray-100 flex-col p-10 fixed h-screen overflow-y-auto z-50 shadow-[10px_0_30px_rgba(0,0,0,0.02)]">
         <Link to="/dashboard" className="flex items-center gap-4 mb-20 px-2 hover:scale-105 transition-transform">
-          <KoalaIcon className="w-12 h-12" />
+          <KoalaLogo className="w-12 h-12" />
           <span className="text-3xl font-black text-[#1B4332] tracking-tighter uppercase">Koala</span>
         </Link>
         <nav className="flex-1 space-y-3">
@@ -216,7 +216,7 @@ const Layout: React.FC<{ user: User; onLogout: () => void }> = ({ user, onLogout
       </aside>
       <header className="lg:hidden bg-white border-b border-gray-100 p-4 sticky top-0 z-[60] flex justify-between items-center h-20 shadow-sm">
         <Link to="/dashboard" className="flex items-center gap-3">
-          <KoalaIcon className="w-10 h-10" />
+          <KoalaLogo className="w-10 h-10" />
           <span className="text-xl font-black text-[#1B4332] tracking-tight uppercase">Koala</span>
         </Link>
         <Link to="/settings" className="w-12 h-12 bg-gray-50 rounded-2xl flex items-center justify-center text-xl active:scale-90 transition-transform shadow-inner border border-gray-100 text-gray-400">⚙️</Link>
