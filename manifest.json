@@ -1,0 +1,23 @@
+{
+  "short_name": "Koala AI",
+  "name": "Koala AI - Klantencommunicatie",
+  "icons": [
+    {
+      "src": "/KOALA LOGO.png",
+      "type": "image/png",
+      "sizes": "128x128"
+    },
+    {
+      "src": "/KOALA LOGO.png",
+      "type": "image/png",
+      "sizes": "512x512",
+      "purpose": "any maskable"
+    }
+  ],
+  "start_url": "/",
+  "background_color": "#F8F9FA",
+  "display": "standalone",
+  "scope": "/",
+  "theme_color": "#1B4332",
+  "description": "AI-assistent voor Belgische KMO's."
+}
